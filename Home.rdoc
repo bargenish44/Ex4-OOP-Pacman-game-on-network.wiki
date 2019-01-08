@@ -16,3 +16,13 @@
 In light of the results of the comparison between the manual game and the automatic game, we decided to build the algorithm.
 
 The method of work and planning is detailed below by: Defining the problem, solving the problem.
+
+1) Defining the problem:
+
+The player's most effective position is automatic.
+
+solution:
+* First stage - obtaining data on the quantity and location of fruit.
+* Step two - divide the screen to 4 and check where the most fruit is.
+* The third stage - dividing the place with the most fruit to 4.
+* Step Four - Position the player at the most effective starting point.
