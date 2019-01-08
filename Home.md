@@ -1,4 +1,4 @@
-Welcome to the Ex4-OOP wiki!
+****Welcome to the Ex4-OOP wiki!
 
                       * * * A table comparing the results of a manual game to an automatic game.
 
