@@ -31,14 +31,14 @@ The player's most effective position is automatic.
 
 2) *Defining* *the* *problem:*
 
-How to know necessarily if there is a "box" between the "player" and "Perry".
+How to know necessarily if there is a "box" between the "player" and "fruit".
 
 *solution*:
 * *First* *stage* - Calculates the straight equation between the "player" and "fruit" and turns it into a line.
 * *Step* *two* - Calculates the straight equation between the points of the box-
 
-  upper right, upper left, right tachanon, lower left, and turns them into lines.
-* *The* *third* *stage* - Checks if the lines of the box cut the player's line to "Perry" and returns the answer-
+  *up* *right* , *up* *left* , *low* *right* , *low* *left* , and turns them into lines.
+* *The* *third* *stage* - Checks if the lines of the box cut the player's line to "fruit" and returns the answer-
   "Truth" or "False".
 * *Step* *Four* - If the answer is "false" then there is necessarily no "box" between them and you can move forward,
  * *Other*:
@@ -55,3 +55,16 @@ How to avoid "ghost" when the "fruit" and "ghost" in the same azimuth.
 * *Other:*
 * *Step* *two* - the "player" will progress slightly to one side and change the "azimuth" progress of the "ghost".
 * *The* *third* *stage* - Because the speed of the player is higher than that of the "ghost" then the "player" can bypass  the "ghost" and reach the fruit without touching the "ghost."
+
+4) *Defining* *the* *problem:*
+
+Movement of the "player" in the direction of the "fruit" in case the distance between them is less than 10 meters.
+
+*solution*:
+
+* *In* *a* *manual* *game* - 
+like the rest of the "player" in a situation where the distance between him and the "fruit" is less than 10 meters.
+* *We* *defined* *a* *function* -
+that eliminates the possibility of going in another direction to be sure that he really ate the fruit.
+
+*Defining* *the* *function* that it continues in the direction of refraction can not be reversed until the "fruit" is eaten.
