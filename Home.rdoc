@@ -68,3 +68,32 @@ like the rest of the "player" in a situation where the distance between him and 
 that eliminates the possibility of going in another direction to be sure that he really ate the fruit.
 
 *Defining* *the* *function* that it continues in the direction of refraction can not be reversed until the "fruit" is eaten.
+
+*Project* *Diagram*
+
+After a group thinking about putting the project into action, we decided to work in a series of stages in order to get the best out of the project.
+
+*Step* *one* - Understand the project in depth.
+
+*Stage* *Two* - Building 4package Which will constitute a proper division of the project.
+
+*Step* *three* - building objects and adapters.
+
+*Algorithm* -Build an algorithm that will answer all the problems that arose before the start of the project.
+
+
+*Packman_Game* - contains all the objects consumed in order to succeed the project.
+
+*Tests* - Testing for all departments.
+
+*Class*:
+* *player* - expresses our player in the project.
+* *Pacman* - expresses our Pacman project.
+* *fruit* - expresses the way of the game and score accumulated.
+* *ghost*- expresses the "evil" created to defeat the player who plays.
+* *Map* - Map of the game.
+* *Time* - giving times of the game.
+* *Box* - expresses the obstacles in the game.
+* *Game* - a combination of all game templates that overshadows them all.
+* *MyFrame* - our "GUI" in order to represent the game in the best and most comfortable way.
+* There are additional math functions for computations of steps and beyond ways
